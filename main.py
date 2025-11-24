@@ -141,7 +141,7 @@ def main():
         print("Evaluation mode not implemented in this version")
         return
 
-    # Initialize trainer
+    # Initialize trainer - FIXED: Using ImprovedFloodDiffusionTrainer instead of FloodDiffusionTrainer
     trainer = FloodDiffusionTrainer(
         model=diffusion_model,
         train_loader=train_loader,

@@ -9,18 +9,18 @@ data:
 # Model architecture
 model:
   diffusion_steps: 1000
-  hidden_dims: [64, 128, 256]
-  condition_dim: 256
+  hidden_dims: [8, 16, 32]
+  condition_dim: 32
   learning_rate: 0.0001  # Changed from 1e-4 to 0.0001 to avoid string issues
   beta_schedule: "cosine"
 
 # Training parameters
 training:
-  batch_size: 16
-  epochs: 1000
+  batch_size: 2
+  epochs: 500
   validation_split: 0.2
   save_interval: 50
-  early_stopping_patience: 20
+  early_stopping_patience: 100
 
 # Evaluation settings
 evaluation:
